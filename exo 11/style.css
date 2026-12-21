@@ -1,0 +1,8 @@
+* { font-family: Calibri, sans-serif; }
+.container { width: 50%; margin: 10px auto; }
+table { width: 100%; }
+table, th, td { border: 2px solid lightgray; border-collapse: collapse; text-align: center; }
+th { background-color: rgb(76, 147, 195); color: white; }
+.resume { display: flex; justify-content: space-between; background-color: rgb(218, 218, 218); padding: 0 10px; }
+.boutons { display: flex; justify-content: flex-end; gap: 15px; margin-top: 20px; }
+button { color: white; font-weight: bold; padding: 6px; border: none; font-size: 15px; cursor: pointer; }
